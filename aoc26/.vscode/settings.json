@@ -1,0 +1,9 @@
+{
+  // Built-in AI: inline gray-text completions, chat, next-edit suggestions
+  "chat.disableAIFeatures": true,
+  "editor.inlineSuggest.enabled": false,
+
+  // Ordinary IntelliSense popup while typing (Pylance)
+  "editor.quickSuggestions": { "other": false, "comments": false, "strings": false },
+  "editor.suggestOnTriggerCharacters": false
+}
