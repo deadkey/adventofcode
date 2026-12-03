@@ -51,7 +51,7 @@ def p2(v):
     su = 0
     cnt = Counter(data)
     bot = cnt.most_common()[::-1]
-    db(bot)
+    
     prod = 1
     for v, c in bot[0:3]:
         prod *= v
